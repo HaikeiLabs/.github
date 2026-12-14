@@ -6,8 +6,8 @@ Agentware is the open-source SDK for the agents you build. Kei puts policies on 
 
 ## Two ways to start
 
-- **Build your own agent.** Agentware is the open-source SDK, in Go, Python, TypeScript and Rust. Start with the [Build an AI agent with permissions and audit](https://docs.haikeilabs.com/tutorials/build-an-agent-you-can-trust/), or go to the [code](https://github.com/HaikeiLabs/agentware).
-- **Bring the coding agent you use.** [Install the kei CLI](https://docs.haikeilabs.com/kei/get-started/install-the-cli), then follow a quickstart: [Claude Code](https://docs.haikeilabs.com/quickstart/claude-code), [Codex](https://docs.haikeilabs.com/quickstart/codex), [OpenCode](https://docs.haikeilabs.com/quickstart/opencode), [Cursor](https://docs.haikeilabs.com/quickstart/cursor) (skills only), [Pi](https://docs.haikeilabs.com/quickstart/pi) or [Open WebUI](https://docs.haikeilabs.com/quickstart/open-webui).
+- **Build your own agent.** Agentware is the open-source SDK, in Go, Python, TypeScript and Rust. Start with the [Build an AI agent with permissions and audit course](https://docs.haikeilabs.com/tutorials/build-an-agent-you-can-trust/), or go to the [code](https://github.com/HaikeiLabs/agentware).
+- **Bring the coding agent you use.** [Install the kei CLI](https://docs.haikeilabs.com/kei/get-started/install-the-cli), then follow a quickstart: [Claude Code](https://docs.haikeilabs.com/quickstart/claude-code), [Codex](https://docs.haikeilabs.com/quickstart/codex), [OpenCode](https://docs.haikeilabs.com/quickstart/opencode), [Cursor](https://docs.haikeilabs.com/quickstart/cursor), [Pi](https://docs.haikeilabs.com/quickstart/pi) or [Open WebUI](https://docs.haikeilabs.com/quickstart/open-webui).
 
 ## Repositories
 
